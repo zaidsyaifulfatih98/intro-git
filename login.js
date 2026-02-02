@@ -1,3 +1,3 @@
-const username = "Zaid";
-const password = "12345";
-const birthdate = "2020-01-01";
+let username = "Zaid";
+let password = "12345";
+let birthdate = "2020-01-01";
